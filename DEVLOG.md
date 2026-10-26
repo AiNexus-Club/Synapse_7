@@ -3,3 +3,5 @@
 **7 Oct** — I started this after reviewing a zipped project on the bus. I kept scrolling past build folders just to find the readme.
 
 **12 Oct** — I tried dumping every path to the terminal. That was fine for my small folder and miserable on a class project. I pulled that print out.
+
+**26 Oct** — I tried it on a new folder before copying the project into it. It quit with a message about max and I didn't get a report.
