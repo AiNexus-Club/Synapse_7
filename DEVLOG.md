@@ -9,3 +9,5 @@
 **6 Nov** — The room booking folder has a lowercase licence file. The report says License is missing. I don't get why this happens.
 
 **9 Nov** — In my bare sample I can count one file by hand but the size section says it checked two entries. I tried a directory link to a large export. The export never showed up.
+
+**11 Nov** — I wanted it to tell me what to look at first. For now I still read the whole page myself.
