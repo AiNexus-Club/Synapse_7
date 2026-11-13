@@ -1,5 +1,7 @@
 # Repo Health Checker
 
+Read [PS.md](PS.md) for the challenge and [START-HERE.md](START-HERE.md) for a quick walkthrough.
+
 This is for the first pass over someone else's project folder.
 I usually want to see the readme, licence and ignore file before getting
 into the source. The report also points out .env files and sizes.
